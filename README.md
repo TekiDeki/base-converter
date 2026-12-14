@@ -4,7 +4,7 @@ Convert numbers between binary, octal, decimal and hexadecimal - no upload, no s
 
 Or visit the live version: https://tekideki.github.io/base-converter/
 
-Source: https://github.com/TekiDeki/Base-Converter
+Source: https://github.com/TekiDeki/base-converter
 
 ## Features
 
